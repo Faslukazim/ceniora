@@ -27,8 +27,14 @@ body{margin:0;background:#f6f4ed}header,section,footer{padding-inline:5%}header{
   summary b{flex:none}
   p,address{font-size:17px;line-height:1.55}
 }
+nav a,#visit a{display:inline-flex;align-items:center;gap:5px}
+a svg{width:1.1em;height:1.1em;flex:none}
+video{opacity:0}
+video.playing{opacity:1}
+figure{background:#110e11 url(poster.jpg) center/cover no-repeat}
+@media(max-width:740px){figure{background-position:46% center}}
 </style>
-<header id="home"><a class="brand" href="#home">CENIORA</a><nav><a href="#courses">Courses</a><a href="#visit">Visit us ↘</a></nav></header>
+<header id="home"><a class="brand" href="#home">CENIORA</a><nav><a href="#courses">Courses</a><a href="#visit">Visit us<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg></a></nav></header>
 <main><figure><video autoplay muted loop playsinline webkit-playsinline preload="auto" poster="poster.jpg" src="reel.mp4" aria-label="A camera operator setting up a studio shot"></video>
 <figcaption><small>KACHERIPADY, ERNAKULAM</small><h1>Film &amp; Music<br>School</h1><a href="#courses">Explore all nine courses　↓</a></figcaption>
 </figure><section id="courses"><div class="row"><h2>Courses</h2><div class="filters"><button aria-pressed="true">All (9)</button><button>Film</button><button>Performance</button><button>Music</button></div></div><div class="photos"><img src="camera.jpg" alt="View through a production camera monitor"><img src="music.jpg" alt="Recording studio mixing desk"></div><div class="grid">
@@ -42,10 +48,15 @@ body{margin:0;background:#f6f4ed}header,section,footer{padding-inline:5%}header{
 <details><summary><b>08</b>Music Production</summary><p>Trace a track from an initial arrangement through recording, layering and mixing.</p></details>
 <details><summary><b>09</b>Music</summary><p>Explore how melody, rhythm and harmony work together to create emotion.</p></details>
 </div></section>
-<section id="visit" class="row"><div><h2>Visit Ceniora</h2><address>308, Mannamthara Tower, Paramara Road<br>Kacheripady, Ernakulam, Keralam 682018</address></div><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Mannamthara+Tower+Paramara+Road+Kacheripady+Ernakulam+682018" target="_blank" rel="noopener">Open in Google Maps ↗</a></section></main>
+<section id="visit" class="row"><div><h2>Visit Ceniora</h2><address>308, Mannamthara Tower, Paramara Road<br>Kacheripady, Ernakulam, Keralam 682018</address></div><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Mannamthara+Tower+Paramara+Road+Kacheripady+Ernakulam+682018" target="_blank" rel="noopener">Open in Google Maps<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 19 19 5M5 5h14v14"/></svg></a></section></main>
 <footer>Ceniora, Ernakulam<a href="#home">Back to top ↑</a></footer>
 <script>
 const video = document.querySelector('video')
+function showPlayback() {
+  video.classList.add('playing')
+}
+video.addEventListener('playing',showPlayback)
+if (!video.paused && video.readyState >= 3) showPlayback()
 video.defaultMuted = true
 video.muted = true
 video.playsInline = true
