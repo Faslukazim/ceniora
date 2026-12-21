@@ -29,7 +29,7 @@ body{margin:0;background:#f6f4ed}header,section,footer{padding-inline:5%}header{
 }
 </style>
 <header id="home"><a class="brand" href="#home">CENIORA</a><nav><a href="#courses">Courses</a><a href="#visit">Visit us ↘</a></nav></header>
-<main><figure><video autoplay muted playsinline preload="auto" poster="camera.jpg" src="44080.mp4" aria-label="A camera operator setting up a studio shot"></video>
+<main><figure><video autoplay muted loop playsinline webkit-playsinline preload="auto" poster="poster.jpg" src="reel.mp4" aria-label="A camera operator setting up a studio shot"></video>
 <figcaption><small>KACHERIPADY, ERNAKULAM</small><h1>Film &amp; Music<br>School</h1><a href="#courses">Explore all nine courses　↓</a></figcaption>
 </figure><section id="courses"><div class="row"><h2>Courses</h2><div class="filters"><button aria-pressed="true">All (9)</button><button>Film</button><button>Performance</button><button>Music</button></div></div><div class="photos"><img src="camera.jpg" alt="View through a production camera monitor"><img src="music.jpg" alt="Recording studio mixing desk"></div><div class="grid">
 <details><summary><b>01</b>Filmmaking</summary><p>Follow a story from its first outline through shooting, editing and the final cut.</p></details>
@@ -46,28 +46,23 @@ body{margin:0;background:#f6f4ed}header,section,footer{padding-inline:5%}header{
 <footer>Ceniora, Ernakulam<a href="#home">Back to top ↑</a></footer>
 <script>
 const video = document.querySelector('video')
-const clips = ['44080.mp4', '44076.mp4']
-let clip = 0
+video.defaultMuted = true
+video.muted = true
+video.playsInline = true
 function resume() {
-  video.muted = true
-  video.play().catch(() => {}) // Keep the poster when autoplay is blocked.
+  if (!document.hidden && video.paused) {
+    video.play().catch(() => {
+      // Browser policy may require a user gesture. Keep the poster visible.
+    })
+  }
 }
-video.onended = () => {
-  clip = (clip + 1) % clips.length
-  video.src = clips[clip]
-  resume()
+video.addEventListener('canplay', resume)
+document.addEventListener('visibilitychange', resume)
+window.addEventListener('pageshow', resume)
+for (const event of ['touchend', 'click', 'keydown']) {
+  document.addEventListener(event, resume, {passive: true})
 }
-document.addEventListener('visibilitychange', () => {
-  if (!document.hidden && video.paused) resume()
-})
-document.addEventListener('touchend', () => {
-  if (video.paused) resume()
-}, {passive:true})
 resume()
 const buttons=document.querySelectorAll('.filters button')
 buttons.forEach((button,i)=>button.onclick=()=>{buttons.forEach(b=>b.setAttribute('aria-pressed',b===button));document.querySelectorAll('details').forEach((el,j)=>el.hidden=!!i&&[1,1,1,2,1,1,2,3,3][j]!==i)})
 </script></html>
-
-
-
-
