@@ -1,14 +1,37 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ceniora — Film & Music in Ernakulam</title>
 <style>
-body{background:#f8f5eb;color:#141411;margin:0 3.5%;font:17px Arial}header,nav,aside,summary,footer,.row{display:flex;align-items:center;justify-content:space-between}header,footer{padding:23px 0;border-bottom:1px solid}nav{gap:4vw}a,button{font:inherit;color:inherit;text-decoration:none;border:none;background:none;cursor:pointer;padding:0}a:hover,button:hover,summary:hover,[aria-pressed=true]{color:#bd3014}strong{display:flex;align-items:center;gap:14px}i{width:42px;height:27px;border-radius:100%;background:repeating-radial-gradient(ellipse,#111 0 2px,transparent 2px 4px);transform:rotate(-30deg)}h1{margin:0}svg{display:block;width:100%}canvas{width:100%;height:clamp(310px,29vw,700px);display:block}figure{position:relative;margin:0}figure button{position:absolute;bottom:18px;left:18px;background:#f8f5eb;padding:12px 18px}aside,b{font:13px monospace}aside{padding:12px 0;border-bottom:1px solid}aside button{font:24px Arial;margin-left:18px}section{padding:5vw 0;border-bottom:1px solid}h2{font:normal 6vw/1 Arial;letter-spacing:-.075em;margin:0}.filters{display:flex;gap:22px}.filters button{border-bottom:1px solid}.grid{margin-top:36px}details{border-top:1px solid #aaa}summary{justify-content:start;padding:20px 0;cursor:pointer;font-size:3vw;letter-spacing:-.05em}summary::-webkit-details-marker{display:none}summary:after{content:'+';margin-left:auto}details[open] summary:after{content:'−'}b{width:10%;letter-spacing:0}p,address{font:normal clamp(18px,1.6vw,32px)/1.45 Arial;max-width:650px}p{margin:0 0 32px 10%}#visit a{border-bottom:1px solid}
+body{background:#f8f5eb;color:#141411;margin:0 3.5%;font:17px Arial}header,nav,aside,summary,footer,.row{display:flex;align-items:center;justify-content:space-between}header,footer{padding:23px 0;border-bottom:1px solid}nav{gap:4vw}a,button{font:inherit;color:inherit;text-decoration:none;border:none;background:none;cursor:pointer;padding:0}a:hover,button:hover,summary:hover,[aria-pressed=true]{color:#bd3014}strong{display:flex;align-items:center;gap:14px}i{width:42px;height:27px;border-radius:100%;background:repeating-radial-gradient(ellipse,#111 0 2px,transparent 2px 4px);transform:rotate(-30deg)}h1{margin:0}svg{display:block;width:100%}canvas{width:100%;height:clamp(310px,29vw,700px);display:block}figure{position:relative;margin:0}aside,b{font:13px monospace}aside{padding:12px 0;border-bottom:1px solid}aside button{font:24px Arial;margin-left:18px}section{padding:5vw 0;border-bottom:1px solid}h2{font:normal 6vw/1 Arial;letter-spacing:-.075em;margin:0}.filters{display:flex;gap:22px}.filters button{border-bottom:1px solid}.grid{margin-top:36px}details{border-top:1px solid #aaa}summary{justify-content:start;padding:20px 0;cursor:pointer;font-size:3vw;letter-spacing:-.05em}summary::-webkit-details-marker{display:none}summary:after{content:'+';margin-left:auto}details[open] summary:after{content:'−'}b{width:10%;letter-spacing:0}p,address{font:normal clamp(18px,1.6vw,32px)/1.45 Arial;max-width:650px}p{margin:0 0 32px 10%}#visit a{border-bottom:1px solid}
 @media(max-width:740px){body{font-size:15px}strong{font-size:0;gap:0}h1{margin:12px 0}.row{display:block}h2{font-size:13vw;margin-bottom:24px}section{padding:44px 0}summary{font-size:6vw}address{margin-bottom:24px}.filters{gap:14px}aside{font-size:11px}canvas{height:42vh}}
-body{margin:0;background:#f6f4ed}header,section,footer{padding-inline:5%}header{position:absolute;top:0;left:0;right:0;z-index:3;color:white;border-color:#ffffff55}header a:hover,figure a:hover,figure button:hover{color:#ffd4b6}.brand{font:bold 29px Arial;letter-spacing:-2px}figure{height:82svh;min-height:530px;overflow:hidden;background:#110e11;color:white}video,figure:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}figure:after{content:'';background:linear-gradient(180deg,#0008,transparent 30%,#0001 42%,#080508bc),linear-gradient(90deg,#11091455,transparent);pointer-events:none}figcaption{position:absolute;left:5%;bottom:10%;z-index:1}small{font:13px monospace;letter-spacing:1.5px}h1{font:normal clamp(66px,8vw,165px)/.93 Arial;letter-spacing:-.075em;margin:20px 0 35px}figcaption a{display:inline-block;border-bottom:1px solid;padding-bottom:6px}figure button{position:static;background:none;padding:0;font-size:20px;color:white}.controls{position:absolute;right:5%;bottom:10%;display:flex;gap:23px;align-items:center;z-index:2}.photos{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:42px}.photos img{width:100%;height:24vw;object-fit:cover}#courses{padding-top:4vw}footer{font-size:14px}
-@media(max-width:740px){.brand{font-size:22px}header{font-size:14px}figure{height:78svh}video{object-position:39% center}figcaption{bottom:17%}.controls{bottom:5%}h1{font-size:15vw}small{font-size:11px}#courses{padding-top:38px}.photos img{height:36vw}.photos{gap:5px;margin-top:26px}}
+body{margin:0;background:#f6f4ed}header,section,footer{padding-inline:5%}header{position:absolute;top:0;left:0;right:0;z-index:3;color:white;border-color:#ffffff55}header a:hover,figure a:hover,figure button:hover{color:#ffd4b6}.brand{font:bold 29px Arial;letter-spacing:-2px}figure{height:82svh;min-height:530px;overflow:hidden;background:#110e11;color:white}video,figure:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}figure:after{content:'';background:linear-gradient(180deg,#000c,transparent 30%,#0004 45%,#080508ed),linear-gradient(90deg,#11091455,transparent);pointer-events:none}figcaption{position:absolute;left:5%;bottom:10%;z-index:1}small{font:13px monospace;letter-spacing:1.5px}h1{font:normal clamp(66px,8vw,165px)/.93 Arial;letter-spacing:-.075em;margin:20px 0 35px}figcaption a{display:inline-block;border-bottom:1px solid;padding-bottom:6px}.photos{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:42px}.photos img{width:100%;height:24vw;object-fit:cover}#courses{padding-top:4vw}footer{font-size:14px}
+@media(max-width:740px){
+  header{padding-block:10px;font-size:15px}
+  header a,figcaption a{display:inline-flex;align-items:center;min-height:44px}
+  .brand{font-size:clamp(22px,6vw,27px);letter-spacing:-1px}
+  nav{gap:5vw}
+  figure{height:76svh;min-height:490px;max-height:800px}
+  video{object-position:46% center}
+  figure:after{background:linear-gradient(#08060bd9,transparent 26%,#08060b22 36%,#08060bbd 58%,#08060bf5)}
+  figcaption{bottom:6%;right:5%}
+  h1{font-size:min(15vw,78px);line-height:1;letter-spacing:-.059em;margin:14px 0 16px}
+  small{font:600 12px Arial;letter-spacing:1.4px}
+  figcaption a{padding:0;font-size:17px}
+  #courses{padding-top:34px}
+  h2{font-size:clamp(42px,12vw,62px);margin-bottom:14px}
+  .filters{justify-content:space-between;gap:6px;flex-wrap:wrap;font-size:clamp(14px,4vw,17px)}
+  .filters button{min-height:44px;border-color:transparent}
+  .filters [aria-pressed=true]{border-color:currentColor;color:#a62c11}
+  .photos img{height:36vw}
+  .photos{gap:6px;margin-top:20px}
+  .grid{margin-top:24px}
+  summary{font-size:clamp(19px,5.45vw,30px);letter-spacing:-.035em}
+  summary b{flex:none}
+  p,address{font-size:17px;line-height:1.55}
+}
 </style>
 <header id="home"><a class="brand" href="#home">CENIORA</a><nav><a href="#courses">Courses</a><a href="#visit">Visit us ↘</a></nav></header>
-<main><figure><video muted playsinline preload="auto" poster="camera.jpg" src="44080.mp4" aria-label="A camera operator setting up a studio shot"></video>
+<main><figure><video autoplay muted playsinline preload="auto" poster="camera.jpg" src="44080.mp4" aria-label="A camera operator setting up a studio shot"></video>
 <figcaption><small>KACHERIPADY, ERNAKULAM</small><h1>Film &amp; Music<br>School</h1><a href="#courses">Explore all nine courses　↓</a></figcaption>
-<div class="controls"><small id="count">01 / 02</small><button aria-label="Play video" id="play">▶</button><button aria-label="Next clip" id="next">→</button></div></figure><section id="courses"><div class="row"><h2>Courses</h2><div class="filters"><button aria-pressed="true">All (9)</button><button>Film</button><button>Performance</button><button>Music</button></div></div><div class="photos"><img src="camera.jpg" alt="View through a production camera monitor"><img src="music.jpg" alt="Recording studio mixing desk"></div><div class="grid">
+</figure><section id="courses"><div class="row"><h2>Courses</h2><div class="filters"><button aria-pressed="true">All (9)</button><button>Film</button><button>Performance</button><button>Music</button></div></div><div class="photos"><img src="camera.jpg" alt="View through a production camera monitor"><img src="music.jpg" alt="Recording studio mixing desk"></div><div class="grid">
 <details><summary><b>01</b>Filmmaking</summary><p>Follow a story from its first outline through shooting, editing and the final cut.</p></details>
 <details><summary><b>02</b>Camera & Cinematography</summary><p>See how lens choice, lighting and camera movement guide the viewer’s eye.</p></details>
 <details><summary><b>03</b>Direction</summary><p>Explore how to stage a scene, communicate with actors and plan shots.</p></details>
@@ -22,15 +45,26 @@ body{margin:0;background:#f6f4ed}header,section,footer{padding-inline:5%}header{
 <section id="visit" class="row"><div><h2>Visit Ceniora</h2><address>308, Mannamthara Tower, Paramara Road<br>Kacheripady, Ernakulam, Keralam 682018</address></div><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Mannamthara+Tower+Paramara+Road+Kacheripady+Ernakulam+682018" target="_blank" rel="noopener">Open in Google Maps ↗</a></section></main>
 <footer>Ceniora, Ernakulam<a href="#home">Back to top ↑</a></footer>
 <script>
-const video=document.querySelector('video'),play=document.querySelector('#play')
-let clip=0
-function sync(){play.textContent=video.paused?'▶':'Ⅱ';play.setAttribute('aria-label',video.paused?'Play video':'Pause video')}
-function run(){video.muted=true;video.play().catch(sync)}
-video.onplay=video.onpause=sync
-play.onclick=()=>video.paused?run():video.pause()
-function nextClip(){clip=1-clip;video.src=clip?'44076.mp4':'44080.mp4';document.querySelector('#count').textContent=clip?'02 / 02':'01 / 02';run()}
-video.onended=document.querySelector('#next').onclick=nextClip
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches)run();const buttons=document.querySelectorAll('.filters button')
+const video = document.querySelector('video')
+const clips = ['44080.mp4', '44076.mp4']
+let clip = 0
+function resume() {
+  video.muted = true
+  video.play().catch(() => {}) // Keep the poster when autoplay is blocked.
+}
+video.onended = () => {
+  clip = (clip + 1) % clips.length
+  video.src = clips[clip]
+  resume()
+}
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden && video.paused) resume()
+})
+document.addEventListener('touchend', () => {
+  if (video.paused) resume()
+}, {passive:true})
+resume()
+const buttons=document.querySelectorAll('.filters button')
 buttons.forEach((button,i)=>button.onclick=()=>{buttons.forEach(b=>b.setAttribute('aria-pressed',b===button));document.querySelectorAll('details').forEach((el,j)=>el.hidden=!!i&&[1,1,1,2,1,1,2,3,3][j]!==i)})
 </script></html>
 
